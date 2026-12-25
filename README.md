@@ -6,7 +6,7 @@ Compresor y extractor para Windows 11 que no necesita el doble de espacio: al ex
 
 ## Descargar
 
-Descarga **Anpakku-instalador.exe** desde la [última versión](https://github.com/garrys859/anpakku/releases/latest) y ejecútalo. Se instala solo para tu usuario.
+Descarga **[Anpakku-instalador.exe](https://raw.githubusercontent.com/garrys859/anpakku/descargas/Anpakku-instalador.exe)** y ejecútalo. Se instala solo para tu usuario.
 
 La primera vez Windows pedirá permiso de administrador una sola vez, para aceptar la firma del menú de clic derecho de Windows 11. Si lo rechazas, el programa funciona igual y sus opciones quedan en «Mostrar más opciones».
 
